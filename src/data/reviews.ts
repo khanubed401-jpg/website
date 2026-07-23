@@ -1,0 +1,91 @@
+import { Review } from '../types';
+
+export const INITIAL_REVIEWS: Review[] = [
+  {
+    id: 'rev-001',
+    productId: 'kb-101',
+    productName: 'Gilded Emerald Silk Ensemble',
+    customerName: 'Ayesha Khan',
+    customerLocation: 'London, UK',
+    rating: 5,
+    date: '2026-07-15',
+    title: 'Exceeded all my expectations! Pure royalty.',
+    comment: 'I ordered this suit for my brother’s engagement party. The quality of the raw silk is outstanding, and the embroidery sparkles so beautifully under evening lights! I opted for custom tailoring and it fitted like a glove. Express shipping arrived in London in just 3 days!',
+    verifiedPurchase: true,
+    fitFeedback: 'True to Size',
+    helpfulCount: 24,
+    photos: ['https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=400']
+  },
+  {
+    id: 'rev-002',
+    productId: 'kb-102',
+    productName: 'Blooming Meadow Lawn Suite',
+    customerName: 'Priya Sharma',
+    customerLocation: 'Toronto, Canada',
+    rating: 5,
+    date: '2026-07-10',
+    title: 'Super breathable & soft lawn fabric!',
+    comment: 'Kapda Bazaar lawn suits are legendary. The crinkle chiffon dupatta drapes so elegantly and the pastel green color is even prettier in person than on camera. Perfect for hot summer days!',
+    verifiedPurchase: true,
+    fitFeedback: 'True to Size',
+    helpfulCount: 18,
+    photos: ['https://images.unsplash.com/photo-1563178406-4cdc2923acbc?auto=format&fit=crop&q=80&w=400']
+  },
+  {
+    id: 'rev-003',
+    productId: 'kb-103',
+    productName: 'Artisanal Brass Stitched Kurti',
+    customerName: 'Sana Ahmed',
+    customerLocation: 'Dubai, UAE',
+    rating: 4,
+    date: '2026-06-28',
+    title: 'Great casual work wear kurti',
+    comment: 'Fabric feels premium and sturdy. The stitching quality on sleeves and schiffli lace detail is very clean. Would love to see more vibrant color choices in Medium!',
+    verifiedPurchase: true,
+    fitFeedback: 'True to Size',
+    helpfulCount: 9
+  },
+  {
+    id: 'rev-004',
+    productId: 'kb-104',
+    productName: 'Crimson Velvet Heritage Saree',
+    customerName: 'Ananya Reddy',
+    customerLocation: 'New York, USA',
+    rating: 5,
+    date: '2026-06-19',
+    title: 'Stunning saree! Received endless compliments',
+    comment: 'Wore this to a winter reception in Manhattan. The velvet is super plush and does not feel heavy at all. The zardozi border gives a regal bridal touch. 10/10 service from Kapda Bazaar!',
+    verifiedPurchase: true,
+    fitFeedback: 'True to Size',
+    helpfulCount: 31,
+    photos: ['https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=400']
+  },
+  {
+    id: 'rev-005',
+    productId: 'kb-105',
+    productName: 'Imperial White Kurta Set',
+    customerName: 'Rohan Malhotra',
+    customerLocation: 'Mumbai, India',
+    rating: 5,
+    date: '2026-06-05',
+    title: 'Tailoring and raw cotton silk quality are spot-on',
+    comment: 'Finding a well-cut white kurta for men online can be tricky, but Kapda Bazaar nailed the fit. The Mandarin collar embroidery is very tasteful and subtle.',
+    verifiedPurchase: true,
+    fitFeedback: 'True to Size',
+    helpfulCount: 15
+  },
+  {
+    id: 'rev-006',
+    productId: 'kb-108',
+    productName: 'Majestic Royal Bridal Lehenga',
+    customerName: 'Zainab Qureshi',
+    customerLocation: 'Chicago, USA',
+    rating: 5,
+    date: '2026-05-22',
+    title: 'My Dream Bridal Outfit!',
+    comment: 'I was nervous ordering my wedding lehenga online, but Kapda Bazaar team guided me through video consultation for custom measurements. The flare, the Swarovski crystals, and the dual dupatta were breathtaking. Thank you so much!',
+    verifiedPurchase: true,
+    fitFeedback: 'True to Size',
+    helpfulCount: 42
+  }
+];

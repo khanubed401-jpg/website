@@ -1,0 +1,6 @@
+{
+  "name": "Kapda Bazaar",
+  "description": "Kapda Bazaar - Official Online Clothing Store featuring premium ethnic and contemporary fashion, online catalog, category filtering, customer reviews, and secure checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
